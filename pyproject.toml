@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "c2rpp"
+version = "0.3.0"
+description = "C²R++: From Example-level to Learner-Level Supervision for Robust Dataset Distillation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5", "torchvision>=0.20", "numpy>=1.24", "Pillow>=9.1"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+benchmark = [
+  "torchattacks==3.5.1",
+]
+
+[project.scripts]
+c2rpp = "c2rpp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["c2rpp*"]
+
+[tool.setuptools.package-data]
+c2rpp = ["presets/*.json"]
+

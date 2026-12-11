@@ -1,0 +1,23 @@
+{
+  "stages": 2,
+  "cycles": 1,
+  "student_epochs": 1,
+  "queries": 4,
+  "batch_size": 8,
+  "ccr_batch_size": 8,
+  "queue_capacity": 8,
+  "negatives": 4,
+  "projection_dim": 4,
+  "reference_epochs": 1,
+  "reference_steps": 1,
+  "attack_steps": 1,
+  "eval_epochs": 1,
+  "eval_milestones": [],
+  "attacks": [
+    "pgd"
+  ],
+  "radii": [
+    2
+  ],
+  "eval_steps": 1
+}

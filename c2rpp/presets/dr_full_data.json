@@ -1,0 +1,9 @@
+{
+  "source": "DD-RobustBench, Tables I and II. Full real training set, PGD at 2/255.",
+  "accuracy_percent": {
+    "cifar10": {"clean": 84.45, "pgd": 14.92},
+    "cifar100": {"clean": 55.74, "pgd": 3.98},
+    "tinyimagenet": {"clean": 38.77, "pgd": 3.20},
+    "imagenette": {"clean": 86.4, "pgd": 20.4}
+  }
+}
